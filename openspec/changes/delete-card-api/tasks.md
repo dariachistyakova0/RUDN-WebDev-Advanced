@@ -14,4 +14,4 @@
 
 - [ ] 4.1 Подключить `express.json()` в `server/index.ts` до подключения роутера
 - [ ] 4.2 Добавить обработчик 404 для неизвестных маршрутов в `server/index.ts`: возвращать JSON `{ error: "Not found" }` со статусом 404, после роутов, но до error-middleware
-- [ ] 4.3 Добавить обработчик ошибок 500 в `server/index.ts`: middleware с четырьмя параметрами `(err, req, res, next)`, возвращать JSON `{ error: "Internal server error" }` со статусом 500, строго в конце
+- [x] 4.3 Добавить обработчик ошибок 500 в `server/index.ts`: middleware с четырьмя параметрами `(err, req, res, next)`, возвращать JSON `{ error: "Internal server error" }` со статусом 500, строго в конце
