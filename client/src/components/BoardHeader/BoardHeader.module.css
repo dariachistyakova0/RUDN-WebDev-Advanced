@@ -19,3 +19,18 @@
   align-items: center;
   gap: 12px;
 }
+.filterButton {
+  background-color: var(--surface, #ffffff);
+  border: 1px solid var(--border, #ccc);
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text, #333);
+  transition: background-color 0.2s ease;
+}
+
+.filterButton:hover {
+  background-color: var(--border, #e0e0e0);
+}
