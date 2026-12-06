@@ -8,7 +8,7 @@
 
 ## 3. Роутер
 
-- [ ] 3.1 Изменить маршрут удаления в `server/routes/cards.router.ts`: `DELETE /cards/:id` вместо `DELETE /cards`
+- [x] 3.1 Изменить маршрут удаления в `server/routes/cards.router.ts`: `DELETE /cards/:id` вместо `DELETE /cards`
 
 ## 4. Middleware и обработчики
 

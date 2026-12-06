@@ -12,4 +12,4 @@ cardsRouter.post
     post
 );
 
-cardsRouter.delete('/cards',del);
+cardsRouter.delete('/cards/:id', del);

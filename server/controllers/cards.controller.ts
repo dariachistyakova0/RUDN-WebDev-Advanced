@@ -15,18 +15,20 @@ export function post (req: Request, res: Response)  {
   res.status(201).json(newCard);
 
 }
- export function del (req: Request, res: Response) {
-  const id = req.query.id?.toString();
+export function del(req: Request, res: Response) {
+  const id = req.params.id;
 
   if (!id) {
     res.sendStatus(400);
     return;
   }
+
   const isDeleted = deleteCard(id);
 
   if (!isDeleted) {
-    res.sendStatus(404);
-  } else {
-    res.sendStatus(204);
+    res.status(404).json({ error: "Card not found" });
+    return;
   }
+
+  res.sendStatus(204);
 }
