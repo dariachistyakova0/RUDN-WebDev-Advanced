@@ -36,9 +36,7 @@ return newCard;
 }
 
 export function deleteCard(id:string){
-    const newCards = cards.filter(
-        card => card.id !== id
-    );
-cards = newCards;
-    return newCards.length !== cards.length;
+    const before = cards.length;
+    cards = cards.filter(card => card.id !== id);
+    return cards.length < before;
 }
